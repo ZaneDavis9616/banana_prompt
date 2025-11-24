@@ -1,0 +1,5 @@
+{
+  "name": "Banana Meta-Prompter",
+  "description": "Reverse-engineer images into reusable prompt templates (Meta-Prompts) for Gemini Banana (Flash Image) generation.",
+  "requestFramePermissions": []
+}
